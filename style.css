@@ -1,0 +1,115 @@
+body{background-color: black;}
+header{background-color: gold;
+padding: 22px;
+border-radius: 24px;}
+nav{display: flex;
+gap: 22px;}
+.link{
+    color: black;
+    font-size: 44px;
+    text-decoration: none;
+ 
+    
+  
+}
+
+
+.hero{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGkbTwIgjz04j_q-vigTQoy7wKLvsouVMx7a8IY-V4UQHLqTAATqpp8B0&s=10);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    position: relative;;
+}
+.hero h2{color: gold;
+-webkit-text-stroke: black 2px;
+text-shadow: 4px  5px red;
+font-size: 324px;
+position: absolute;
+top: 900px;
+
+}
+
+.cards{
+display: flex;
+flex-wrap: wrap;
+gap: 44px;
+justify-content: center;
+background-color: red;
+border: 22px soid black;
+}
+
+.card{
+    max-width: 700px;
+    background-color: gold;
+    border-radius: 33px;
+    padding: 24px;
+    margin-top: 42px;
+    margin-bottom: 22px;
+    border: 22px solid black;
+}
+
+.card img{
+    display: block;
+    width: 100%;
+}
+
+.card p{font-size: 33px;
+text-align: center;}
+
+footer{justify-content: center;
+text-align: center;
+font-size: 44px;
+background-color: gold;
+}
+
+.social a{
+    color: red;
+    font-size: 44px;
+   margin-left: 33px;
+}
+
+.about{
+    font-size: 55px;
+    background-color: gold;
+    border: 12px solid black;
+    border-radius: 24px;
+    padding: 23px;
+    margin-top: 20px;
+}
+
+.about h2{text-align: center;}
+
+.about2{ font-size: 55px;
+    background-color: gold;
+    border: 12px solid black;
+    border-radius: 24px;
+    padding: 23px;
+    margin-top: 20px;
+   
+}
+
+form{font-size: 44px;
+background-color: yellow;
+border-radius:22px ;
+margin-top: 33px;
+padding: 400px;}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    border-radius: 22px;
+
+}
+
+.bugsy{
+    display: flex;
+    justify-content: center;
+
+}
+
+
